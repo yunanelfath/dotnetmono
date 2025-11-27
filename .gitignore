@@ -1,0 +1,29 @@
+# Build directories
+bin/
+obj/
+
+# Visual Studio / VS Code
+.vscode/
+*.user
+*.suo
+*.userprefs
+
+# MacOS artifacts
+.DS_Store
+
+# ASP.NET dev artifacts
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# HTTP test files (optional)
+*.http
+
+# If you don't want to commit environment-specific settings
+Properties/launchSettings.json
+
+# Ignore secrets if any
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
